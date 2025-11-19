@@ -1,7 +1,7 @@
 # DuctTape
-all your app are belong to nostr
-<img width="256" height="335" alt="n2" src="https://github.com/user-attachments/assets/93c909e3-c036-4e2e-976c-1af1f8ce8fac" />
 
+<img width="256" height="335" alt="n2" src="https://github.com/user-attachments/assets/93c909e3-c036-4e2e-976c-1af1f8ce8fac" />
+all your app are belong to nostr
 
 
 ### why duct tape nostr to non-nostr apps?
